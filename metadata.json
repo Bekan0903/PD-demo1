@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Nifas Silk Lafto Sub-City Police Department",
+  "description": "The official digital portal for the Nifas Silk Lafto Sub-City Police Department in Addis Ababa, offering online crime reporting, safety alerts, crime statistics, and community services.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
